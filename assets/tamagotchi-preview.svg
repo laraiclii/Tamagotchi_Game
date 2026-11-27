@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+  <title id="title">Tamagotchi game preview</title>
+  <desc id="desc">A friendly pixel-art pet displayed beside a console-style needs dashboard.</desc>
+  <rect width="900" height="500" rx="28" fill="#fff7e8"/>
+  <circle cx="110" cy="84" r="34" fill="#ffd166" opacity=".8"/>
+  <path d="M0 400 Q180 350 350 405 T700 390 T900 400 V500 H0Z" fill="#d9f3e5"/>
+  <text x="52" y="64" fill="#26324a" font-family="Verdana, sans-serif" font-size="25" font-weight="700">LITTLE PET, BIG ADVENTURE</text>
+  <g transform="translate(100 130)" shape-rendering="crispEdges">
+    <rect x="90" y="15" width="55" height="30" rx="9" fill="#8b6bd6"/>
+    <rect x="55" y="40" width="125" height="110" rx="28" fill="#a78bfa"/>
+    <path d="M70 55 L52 17 L102 44 M160 45 L187 15 L177 72" fill="#a78bfa" stroke="#8b6bd6" stroke-width="8" stroke-linejoin="round"/>
+    <ellipse cx="94" cy="91" rx="9" ry="13" fill="#26324a"/>
+    <ellipse cx="147" cy="91" rx="9" ry="13" fill="#26324a"/>
+    <path d="M111 111 Q122 123 135 111" fill="none" stroke="#26324a" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="76" cy="111" r="10" fill="#ff9aa2"/><circle cx="165" cy="111" r="10" fill="#ff9aa2"/>
+    <rect x="39" y="150" width="35" height="24" rx="10" fill="#8b6bd6"/>
+    <rect x="162" y="150" width="35" height="24" rx="10" fill="#8b6bd6"/>
+    <rect x="73" y="145" width="90" height="20" rx="9" fill="#8b6bd6"/>
+    <path d="M46 190 Q112 215 190 190" fill="none" stroke="#7c5cc4" stroke-width="8" stroke-linecap="round"/>
+    <text x="79" y="250" fill="#514078" font-family="Verdana, sans-serif" font-size="20" font-weight="700">YOUR NEW BUDDY</text>
+  </g>
+  <g transform="translate(430 105)">
+    <rect width="410" height="300" rx="22" fill="#ffffff" stroke="#e7ddf8" stroke-width="3"/>
+    <text x="30" y="48" fill="#26324a" font-family="Verdana, sans-serif" font-size="24" font-weight="700">PET STATUS</text>
+    <text x="30" y="91" fill="#536078" font-family="Verdana, sans-serif" font-size="17">Hunger</text>
+    <rect x="150" y="72" width="220" height="20" rx="10" fill="#f0edf5"/><rect x="150" y="72" width="165" height="20" rx="10" fill="#ff9f68"/>
+    <text x="30" y="139" fill="#536078" font-family="Verdana, sans-serif" font-size="17">Sleepiness</text>
+    <rect x="150" y="120" width="220" height="20" rx="10" fill="#f0edf5"/><rect x="150" y="120" width="105" height="20" rx="10" fill="#8b9cf6"/>
+    <text x="30" y="187" fill="#536078" font-family="Verdana, sans-serif" font-size="17">Playfulness</text>
+    <rect x="150" y="168" width="220" height="20" rx="10" fill="#f0edf5"/><rect x="150" y="168" width="185" height="20" rx="10" fill="#60c9a5"/>
+    <text x="30" y="235" fill="#536078" font-family="Verdana, sans-serif" font-size="17">Cleanliness</text>
+    <rect x="150" y="216" width="220" height="20" rx="10" fill="#f0edf5"/><rect x="150" y="216" width="135" height="20" rx="10" fill="#f2c94c"/>
+    <text x="30" y="276" fill="#7c5cc4" font-family="Verdana, sans-serif" font-size="15" font-weight="700">1 FEED  ·  2 PLAY  ·  3 CLEAN  ·  4 SLEEP</text>
+  </g>
+  <text x="52" y="466" fill="#64748b" font-family="Verdana, sans-serif" font-size="14">A console game about keeping your virtual friend happy and healthy.</text>
+</svg>

@@ -2,6 +2,10 @@
 
 A console-based Tamagotchi game written in Java. Create a virtual pet, choose its type and name, then keep it healthy by managing hunger, sleepiness, playfulness, and cleanliness.
 
+## Game preview
+
+![Pixel-art Tamagotchi with a needs dashboard](assets/tamagotchi-preview.svg)
+
 ## Features
 
 - Create a Tamagotchi with a custom name
