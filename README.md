@@ -4,7 +4,28 @@ A console-based Tamagotchi game written in Java. Create a virtual pet, choose it
 
 ## Game preview
 
-![Pixel-art Tamagotchi with a needs dashboard](assets/tamagotchi-preview.svg)
+```text
+Enter your tamagotchi name: Mochi
+Enter your tamagotchi type (cat/human/bird/bunny/dog): cat
+   /\_/\
+  / o o \
+ (   "   )
+  \~(*)~/
+   // \\
+What do you want to do with Mochi?
+Sleep: ##########
+Hunger: ##########
+Happiness: ##########
+Cleanliness: ##########
+--------------------------------
+1. Feed
+2. Play
+3. Clean
+4. Sleep
+5. Skip
+-----------------------------------
+> 
+```
 
 ## Features
 
